@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+:root { --base: #07100f; --panel: #0c1816; --mint: #65efb5; --text: #edf8f4; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--base); color: var(--text); font-family: Arial, Helvetica, sans-serif; text-rendering: optimizeLegibility; }
+button, a { font: inherit; }
+button:focus-visible, a:focus-visible { outline: 3px solid var(--mint); outline-offset: 3px; }
+.relay-grid { background-image: linear-gradient(rgba(101,239,181,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(101,239,181,.05) 1px, transparent 1px); background-size: 48px 48px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
